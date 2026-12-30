@@ -1,8 +1,6 @@
 ### 👋 Hi, I’m Sankaran!
 
-- 👀 I’m passionate about **Web Development** and have strong expertise in **React** and **React Native**.
-- 🌱 Currently, I’m expanding my skills in **Java Spring Boot**, **Gradle**, and **CI/CD migration**.
-- 🛠️ I'm also learning tools like **Docker** and working with **Pipelines** (including **Testing**, **Vulnerability Assessment**, **Quality Check**, and **Deployment**).
+- 👀 I’m passionate about **Web Development** and have strong expertise in **React**.
 - 💻 My projects involve building efficient web and mobile applications with modern technologies.
   
 ### 🌟 Notable Contributions & Private Work
@@ -11,7 +9,6 @@
 - 🚀 Private work includes:
   - Implementing **CI/CD pipelines** for robust application deployment.
   - Migrating **legacy systems** to modern frameworks and architectures.
-  - Leading **React Native** development efforts for cross-platform mobile solutions.
 
 ### 📫 How to reach me
 - Email: sankaran.m@outlook.com
